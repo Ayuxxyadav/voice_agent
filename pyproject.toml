@@ -7,7 +7,10 @@ authors = [
     { name = "Ayush Yadav", email = "ayush.yadav@leadwisdoms.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "livekit-agents[google,sarvam,silero]~=1.0",
+    "python-dotenv>=1.2.5",
+]
 
 [project.scripts]
 voice-agent = "voice_agent:main"
